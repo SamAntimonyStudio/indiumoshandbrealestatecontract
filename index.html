@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Compliance Services Agreement — H&B Real Estate</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Crimson+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#271337; --violet:#5E2BDA; --purple:#6E5FD1; --lavender:#BABEFB;
+    --lime:#D1E104; --paper:#FCFBFF; --body:#2A2340; --muted:#6A6482; --hair:#E4E0F0;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+  body{font-family:'Space Grotesk',sans-serif;color:var(--body);background:#DED9EC;}
+
+  /* screen chrome */
+  .bar{position:sticky;top:0;z-index:50;background:var(--ink);color:#EEE9FB;
+       display:flex;align-items:center;justify-content:space-between;
+       padding:11px 20px;font-size:13px;box-shadow:0 2px 14px rgba(39,19,55,.28);}
+  .bar .t{font-family:'Crimson Pro',serif;font-weight:600;font-size:15px;}
+  .bar .t span{color:var(--lavender);font-family:'Space Grotesk';font-size:11px;font-weight:400;margin-left:10px;}
+  .bar button{font-family:'Space Grotesk';font-weight:600;font-size:12px;letter-spacing:.4px;
+       background:var(--lime);color:#2A2600;border:0;border-radius:6px;padding:9px 16px;cursor:pointer;}
+  .bar button:hover{filter:brightness(1.06);}
+  .stage{padding:26px 16px 60px;display:flex;flex-direction:column;align-items:center;gap:22px;}
+
+  .page{position:relative;width:210mm;min-height:297mm;background:var(--paper);
+        padding:22mm 20mm 20mm;overflow:hidden;box-shadow:0 10px 40px rgba(39,19,55,.20);}
+  .page.cover,.page.contact{background:var(--ink);padding:0;}
+
+  /* editable fields */
+  .edit{border-bottom:1.4px dashed var(--violet);padding:0 5px;min-width:70px;display:inline-block;
+        color:var(--ink);font-weight:600;outline:none;cursor:text;transition:background .15s;}
+  .edit:empty:before{content:attr(data-ph);color:#B0A9C6;font-weight:400;font-style:italic;}
+  .edit:hover{background:#F2EFFB;}
+  .edit:focus{background:#FBF7DE;border-bottom-color:var(--lime);}
+  .cover .edit,.contact .edit{border-bottom-color:var(--lavender);color:#EAD86B;font-weight:600;}
+  .cover .edit:hover,.contact .edit:hover{background:rgba(186,190,251,.12);}
+  .cover .edit:focus,.contact .edit:focus{background:rgba(209,225,4,.14);border-bottom-color:var(--lime);}
+
+  /* cover */
+  .cover-inner{padding:24mm 20mm 20mm;display:flex;flex-direction:column;min-height:297mm;position:relative;z-index:2;}
+  .lattice{position:absolute;inset:0;z-index:1;}
+  .wordmark{font-family:'Crimson Pro',serif;font-size:23px;font-weight:600;letter-spacing:.5px;color:#fff;}
+  .wordmark b{font-weight:700;} .wordmark i{color:var(--lavender);font-style:normal;}
+  .cover-eyebrow{margin-top:auto;font-size:9pt;letter-spacing:3.5px;text-transform:uppercase;color:var(--lavender);font-weight:500;}
+  .cover-title{font-family:'Crimson Pro',serif;font-weight:600;font-size:52px;line-height:1.03;color:#fff;margin-top:14px;letter-spacing:-.5px;}
+  .cover-sub{font-size:11.5pt;color:#C9C2E4;max-width:118mm;margin-top:16px;line-height:1.65;}
+  .lime-rule{width:56px;height:3px;background:var(--lime);margin-top:26px;}
+  .parties{margin-top:30px;display:flex;gap:40px;}
+  .party{flex:1;}
+  .party .k{font-size:8pt;letter-spacing:2.5px;text-transform:uppercase;color:var(--lavender);}
+  .party .v{font-family:'Crimson Pro',serif;font-size:20px;color:#fff;margin-top:6px;line-height:1.2;}
+  .party .m{font-size:9pt;color:#B7AFD6;margin-top:8px;line-height:1.9;}
+  .cover-meta{margin-top:32px;display:flex;border-top:1px solid rgba(186,190,251,.28);padding-top:16px;}
+  .cover-meta .cell{flex:1;}
+  .cover-meta .ck{font-size:7.5pt;letter-spacing:2px;text-transform:uppercase;color:var(--lavender);}
+  .cover-meta .cv{font-size:10pt;color:#EEE9FB;margin-top:5px;}
+
+  /* content */
+  body{font-size:10.2pt;line-height:1.6;}
+  .runhead{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--hair);padding-bottom:9px;margin-bottom:16px;}
+  .rh-name{font-family:'Crimson Pro',serif;font-size:13px;font-weight:600;color:var(--ink);}
+  .runhead .r{font-size:8pt;letter-spacing:1.6px;text-transform:uppercase;color:var(--muted);}
+  h2.sec{font-family:'Crimson Pro',serif;font-size:19px;font-weight:600;color:var(--ink);margin:22px 0 3px;letter-spacing:-.2px;}
+  h2.sec:first-of-type{margin-top:4px;}
+  .sec-num{color:var(--violet);}
+  .sec-lead{font-size:10.2pt;color:var(--muted);margin-bottom:11px;}
+  h3.sub{font-size:9pt;letter-spacing:2px;text-transform:uppercase;color:var(--violet);font-weight:600;margin:15px 0 7px;}
+  p{margin-bottom:8px;} p strong{color:var(--ink);font-weight:600;}
+  .cl{display:flex;gap:11px;margin-bottom:7px;}
+  .cl .n{font-weight:600;color:var(--violet);font-size:9.5pt;flex:none;width:26px;padding-top:1px;}
+  .cl .t{flex:1;}
+  ul.clean{list-style:none;margin:4px 0 8px;}
+  ul.clean li{position:relative;padding-left:16px;margin-bottom:5px;}
+  ul.clean li:before{content:"";position:absolute;left:0;top:7px;width:5px;height:5px;background:var(--lime);border-radius:1px;}
+  ul.clean.out li:before{background:var(--lavender);}
+  table{width:100%;border-collapse:collapse;margin:6px 0 12px;font-size:9.6pt;}
+  thead th{background:var(--ink);color:#EEE9FB;text-align:left;padding:9px 11px;font-size:7.5pt;letter-spacing:1.6px;text-transform:uppercase;font-weight:500;}
+  tbody td{padding:9px 11px;border-bottom:1px solid var(--hair);vertical-align:top;}
+  tbody tr:nth-child(even){background:#F7F5FD;}
+  td .lab{font-weight:600;color:var(--ink);} td .desc{color:var(--muted);font-size:9pt;margin-top:2px;}
+  td.fee{font-weight:600;color:var(--violet);white-space:nowrap;text-align:right;}
+  td.fee .strike{color:var(--muted);font-weight:400;text-decoration:line-through;font-size:8.5pt;display:block;}
+  .callout{background:#F2EFFB;border-left:3px solid var(--violet);padding:12px 15px;margin:12px 0;border-radius:0 4px 4px 0;}
+  .callout .ct{font-size:8pt;letter-spacing:2px;text-transform:uppercase;color:var(--violet);font-weight:600;margin-bottom:5px;}
+  .callout p{margin-bottom:0;font-size:9.8pt;}
+  .sigblock{margin-top:14px;display:flex;gap:34px;}
+  .sig{flex:1;}
+  .sig .cap{font-size:8pt;letter-spacing:2px;text-transform:uppercase;color:var(--violet);margin-bottom:20px;font-weight:600;}
+  .sig .line{border-bottom:1.3px solid var(--ink);height:26px;margin-bottom:6px;}
+  .sig .lbl{font-size:8.5pt;color:var(--muted);}
+  .sig .row2{margin-top:16px;}
+  .foot{position:absolute;bottom:12mm;left:20mm;right:20mm;display:flex;justify-content:space-between;border-top:1px solid var(--hair);padding-top:7px;font-size:7.5pt;color:var(--muted);letter-spacing:.4px;}
+  .foot .c{color:var(--violet);font-weight:600;}
+
+  /* contact */
+  .contact .cover-inner{justify-content:center;}
+
+  @media print{
+    body{background:#fff;}
+    .bar{display:none;}
+    .stage{padding:0;gap:0;}
+    .page{box-shadow:none;margin:0;width:210mm;min-height:297mm;page-break-after:always;}
+    .page:last-child{page-break-after:auto;}
+    .edit{border-bottom:1px solid transparent !important;background:transparent !important;}
+    .cover .edit,.contact .edit{color:#EAD86B !important;}
+  }
+  @page{size:A4 portrait;margin:0;}
+</style>
+</head>
+<body>
+
+<div class="bar">
+  <div class="t">Compliance Services Agreement <span>Live document · dotted fields are editable</span></div>
+  <button onclick="window.print()">Save as PDF</button>
+</div>
+
+<div class="stage">
+
+<!-- COVER -->
+<section class="page cover">
+  <svg class="lattice" viewBox="0 0 210 297" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <pattern id="hex" width="26" height="30" patternUnits="userSpaceOnUse" patternTransform="translate(120 150)">
+        <path d="M13 0 L26 7.5 L26 22.5 L13 30 L0 22.5 L0 7.5 Z" fill="none" stroke="#5E2BDA" stroke-width="0.4" opacity="0.55"/>
+      </pattern>
+      <radialGradient id="glow" cx="78%" cy="20%" r="60%">
+        <stop offset="0%" stop-color="#5E2BDA" stop-opacity="0.55"/><stop offset="100%" stop-color="#271337" stop-opacity="0"/>
+      </radialGradient>
+    </defs>
+    <rect width="210" height="297" fill="#271337"/><rect width="210" height="297" fill="url(#glow)"/>
+    <rect x="95" y="70" width="180" height="200" fill="url(#hex)"/>
+  </svg>
+  <div class="cover-inner">
+    <div class="wordmark"><b>indium</b><i>.</i></div>
+    <div class="cover-eyebrow">Compliance Services Agreement</div>
+    <div class="cover-title">AML/CTF Compliance,<br>operationalised.</div>
+    <div class="cover-sub">This agreement sets out the terms on which Indium provides its real estate compliance platform and customer due diligence facilitation to H &amp; B Real Estate for the sales side of the business, ahead of the AUSTRAC obligations commencing 1 July 2026.</div>
+    <div class="lime-rule"></div>
+    <div class="parties">
+      <div class="party">
+        <div class="k">Provider</div>
+        <div class="v">IndiumOS Pty Ltd</div>
+        <div class="m">Trading as Indium<br>
+          ABN <span class="edit" id="ind-abn" data-ph="ABN">23 629 815 407</span><br>
+          ACN <span class="edit" id="ind-acn" data-ph="ACN">629 815 407</span><br>
+          Melbourne, Victoria</div>
+      </div>
+      <div class="party">
+        <div class="k">Client</div>
+        <div class="v" contenteditable="false">H &amp; B Real Estate</div>
+        <div class="m">Entity <span class="edit" id="hb-name" data-ph="legal entity name"></span><br>
+          ABN <span class="edit" id="hb-abn" data-ph="ABN"></span><br>
+          ACN <span class="edit" id="hb-acn" data-ph="ACN"></span><br>
+          A5 / 460 Victoria Street, Brunswick VIC 3056</div>
+      </div>
+    </div>
+    <div class="cover-meta">
+      <div class="cell"><div class="ck">Agreement ref</div><div class="cv">IND-HB-2026-01</div></div>
+      <div class="cell"><div class="ck">Effective date</div><div class="cv"><span class="edit" id="eff-date" data-ph="date">9 July 2026</span></div></div>
+      <div class="cell"><div class="ck">Initial term</div><div class="cv">12 months</div></div>
+      <div class="cell"><div class="ck">Prepared by</div><div class="cv">Sam Hill, Indium</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- PAGE 2 -->
+<section class="page">
+  <div class="runhead"><span class="rh-name">Compliance Services Agreement</span><span class="r">H &amp; B Real Estate</span></div>
+  <h2 class="sec"><span class="sec-num">1.</span> Parties and commencement</h2>
+  <div class="cl"><div class="n">1.1</div><div class="t">This agreement is made between <strong>IndiumOS Pty Ltd</strong> (ACN <span class="edit" id="ind-acn-body">629 815 407</span>), trading as Indium (<strong>Indium</strong>, <strong>we</strong>, <strong>us</strong>), and <strong>H &amp; B Real Estate</strong> of A5 / 460 Victoria Street, Brunswick VIC 3056 (the <strong>Client</strong>, <strong>you</strong>).</div></div>
+  <div class="cl"><div class="n">1.2</div><div class="t">This agreement commences on the Effective Date shown on the cover (<span class="edit" id="eff-date-body">9 July 2026</span>) and continues for the Initial Term set out in clause 6, unless ended earlier under clause 9.</div></div>
+  <div class="cl"><div class="n">1.3</div><div class="t">Platform access and onboarding begin on the <strong>Commencement Date</strong>, being the date Indium confirms your workspace is provisioned. Subscription fees are calculated from the Commencement Date.</div></div>
+
+  <h2 class="sec"><span class="sec-num">2.</span> Scope of services</h2>
+  <p class="sec-lead">Indium delivers the compliance layer for your sales operation. Not a document library, not a quarterly reminder. A live, stageful, role-gated system that moves with the transaction.</p>
+  <h3 class="sub">Included in your subscription</h3>
+  <ul class="clean">
+    <li><strong>14-stage AML/CTF compliance workflow.</strong> Structured customer due diligence and enhanced due diligence, file completeness checks, exception documentation and an audit-ready trail across every sales transaction.</li>
+    <li><strong>Customer due diligence facilitation.</strong> Electronic identity verification, PEP and sanctions screening, beneficial ownership and source of funds or wealth prompts for vendors and purchasers.</li>
+    <li><strong>Risk assessment and reporting support.</strong> Agency and transaction risk registers, and preparation support for suspicious matter reports (SMRs) and threshold transaction reports (TTRs).</li>
+    <li><strong>AML/CTF program.</strong> A compliance program prepared to meet your obligations under the AML/CTF regime, structured for your sales operation and maintained as the rules evolve.</li>
+    <li><strong>Seven-year record retention.</strong> Secure retention of CDD records and compliance evidence for the period required under the Act, retrievable on demand.</li>
+    <li><strong>Role-based dashboards.</strong> Principal-level oversight of every file's compliance and settlement readiness, and agent-level views scoped to their own transactions.</li>
+    <li><strong>Training, CPD and certification.</strong> Role-specific AML training for all staff, completion tracking, refresher scheduling and certification. Bundled at no additional cost.</li>
+    <li><strong>AI compliance support.</strong> A compliance assistant available to your team for real-time AML guidance and CDD questions, in context, with no wait time.</li>
+  </ul>
+  <h3 class="sub">Out of scope</h3>
+  <ul class="clean out">
+    <li><strong>Property management and leasing.</strong> These activities fall outside the AML/CTF designated services regime and are not covered. This agreement is confined to the sales side of your business.</li>
+    <li><strong>Legal advice.</strong> Indium provides a compliance system and facilitation. It does not provide legal advice. You should obtain your own advice on your obligations where required.</li>
+    <li><strong>Acting as your reporting entity.</strong> Indium does not become the reporting entity and does not lodge reports to AUSTRAC as principal on your behalf. See clause 4.</li>
+  </ul>
+  <div class="foot"><span>IndiumOS Pty Ltd &nbsp;·&nbsp; <span class="c">Compliance Services Agreement</span></span><span>Page 2 of 6</span></div>
+</section>
+
+<!-- PAGE 3 -->
+<section class="page">
+  <div class="runhead"><span class="rh-name">Compliance Services Agreement</span><span class="r">H &amp; B Real Estate</span></div>
+  <h2 class="sec"><span class="sec-num">3.</span> Fees and payment</h2>
+  <p class="sec-lead">Founding-cohort pricing. Set-up and training carry no charge, and the platform rate is locked for the full term.</p>
+  <table>
+    <thead><tr><th style="width:30%">Item</th><th style="width:46%">Detail</th><th style="width:24%;text-align:right">Fee (AUD)</th></tr></thead>
+    <tbody>
+      <tr><td><span class="lab">Platform subscription</span></td><td><span class="desc">Compliance module, sales side, all users. Rate locked for the 12-month Initial Term.</span></td><td class="fee">$199 / month<span class="strike">was $444 / month</span></td></tr>
+      <tr><td><span class="lab">AML/CTF program build &amp; onboarding</span></td><td><span class="desc">One-time program setup, workflow configuration and workspace provisioning.</span></td><td class="fee">Waived<span class="strike">was $2,500</span></td></tr>
+      <tr><td><span class="lab">Training, CPD &amp; certification</span></td><td><span class="desc">Role-based AML training for all staff, tracking and certification.</span></td><td class="fee">Included</td></tr>
+      <tr><td><span class="lab">CDD searches</span></td><td><span class="desc">Per party verified (vendor or purchaser). Identity verification, PEP and sanctions screening, beneficial ownership.</span></td><td class="fee">$60 / search</td></tr>
+      <tr><td><span class="lab">Client-funded CDD pass-through</span></td><td><span class="desc">Optional. From August 2026 the $60 search cost can be passed through to the vendor or purchaser, making CDD revenue-neutral to the agency.</span></td><td class="fee">From Aug 2026</td></tr>
+    </tbody>
+  </table>
+  <div class="callout"><div class="ct">The founding number</div><p>Expected sales-side CDD volume of roughly 40 searches per year. On the client-funded model from August 2026, your ongoing compliance cost sits close to the subscription alone.</p></div>
+  <h3 class="sub">Payment terms</h3>
+  <div class="cl"><div class="n">3.1</div><div class="t">All fees are stated in Australian dollars and are <strong>exclusive of GST</strong>, which is payable in addition where applicable.</div></div>
+  <div class="cl"><div class="n">3.2</div><div class="t">The platform subscription is billed <strong>monthly in advance</strong> by direct debit or card, beginning on the Commencement Date.</div></div>
+  <div class="cl"><div class="n">3.3</div><div class="t">CDD searches are billed monthly in arrears based on searches run in the period. Where the client-funded pass-through is enabled, the applicable search cost is charged to the vendor or purchaser and collected on your behalf.</div></div>
+  <div class="cl"><div class="n">3.4</div><div class="t">Invoices are due within <strong>14 days</strong>. Amounts unpaid after 30 days may attract a pause on non-compliance-critical features on 7 days' notice. Access to your compliance records is not withheld.</div></div>
+  <div class="cl"><div class="n">3.5</div><div class="t">The $199 rate is held for the Initial Term. Any change at renewal will be notified at least 30 days before the term ends.</div></div>
+  <h2 class="sec"><span class="sec-num">4.</span> Your obligations as the reporting entity</h2>
+  <div class="callout" style="background:#FBF3EE;border-left-color:#8C4D28;"><div class="ct" style="color:#8C4D28;">Load-bearing clause</div><p>H &amp; B Real Estate is and remains the <strong>reporting entity</strong> registered with AUSTRAC and retains ultimate responsibility for meeting its obligations under the AML/CTF Act. Indium provides the system, workflow and facilitation that make those obligations practical to meet. It does not assume them.</p></div>
+  <div class="cl"><div class="n">4.1</div><div class="t">You are responsible for your AUSTRAC enrolment and registration, for adopting your AML/CTF program, for the decisions to submit or not submit reports, and for the accuracy of information you provide.</div></div>
+  <div class="cl"><div class="n">4.2</div><div class="t">You will nominate an AML/CTF compliance officer, keep your staff engaged with the workflow and training, and act on the risk flags the system surfaces.</div></div>
+  <div class="cl"><div class="n">4.3</div><div class="t">Indium's guidance and AI support are decision support, not legal or regulatory advice, and do not replace your own judgement or the advice of your professional advisers.</div></div>
+  <div class="foot"><span>IndiumOS Pty Ltd &nbsp;·&nbsp; <span class="c">Compliance Services Agreement</span></span><span>Page 3 of 6</span></div>
+</section>
+
+<!-- PAGE 4 -->
+<section class="page">
+  <div class="runhead"><span class="rh-name">Compliance Services Agreement</span><span class="r">Terms and conditions</span></div>
+  <h2 class="sec"><span class="sec-num">5.</span> Data, records and privacy</h2>
+  <div class="cl"><div class="n">5.1</div><div class="t">Compliance data, CDD records and the identity information of your vendors and purchasers remain <strong>your data</strong>. Indium holds and processes it to deliver the services and to meet retention obligations under the Act.</div></div>
+  <div class="cl"><div class="n">5.2</div><div class="t">Indium retains CDD and compliance records for <strong>seven years</strong> as required under the AML/CTF regime, and makes them available to you for audit or regulator response on request.</div></div>
+  <div class="cl"><div class="n">5.3</div><div class="t">Indium handles personal information in line with the Privacy Act 1988 (Cth) and the Australian Privacy Principles. Data is hosted in Australia. Sub-processors are engaged under equivalent confidentiality and security obligations.</div></div>
+  <div class="cl"><div class="n">5.4</div><div class="t">On termination, Indium will provide an export of your compliance records in a usable format, and will continue to retain records only as required by law.</div></div>
+  <h2 class="sec"><span class="sec-num">6.</span> Term and renewal</h2>
+  <div class="cl"><div class="n">6.1</div><div class="t">The <strong>Initial Term is 12 months</strong> from the Commencement Date. Founding-cohort pricing applies for the whole of the Initial Term.</div></div>
+  <div class="cl"><div class="n">6.2</div><div class="t">At the end of the Initial Term the agreement continues month to month unless either party gives 30 days' written notice, or the parties agree renewal terms.</div></div>
+  <h2 class="sec"><span class="sec-num">7.</span> Confidentiality and intellectual property</h2>
+  <div class="cl"><div class="n">7.1</div><div class="t">Each party keeps the other's confidential information confidential and uses it only for this agreement.</div></div>
+  <div class="cl"><div class="n">7.2</div><div class="t">The Indium platform, workflow, program templates, training content and all related intellectual property remain owned by Indium. You receive a non-exclusive, non-transferable licence to use them for the term.</div></div>
+  <div class="cl"><div class="n">7.3</div><div class="t">Indium may refer to H &amp; B Real Estate as a client in its founding-cohort materials. Any use of your name or logo beyond that will be agreed with you first.</div></div>
+  <h2 class="sec"><span class="sec-num">8.</span> Warranties and liability</h2>
+  <div class="cl"><div class="n">8.1</div><div class="t">Indium will provide the services with due care and skill, and will keep the platform aligned with the AML/CTF obligations as they apply to real estate sales.</div></div>
+  <div class="cl"><div class="n">8.2</div><div class="t">Nothing in this agreement excludes rights you have under the Australian Consumer Law. Where liability can be limited, it is limited to resupplying the services or the cost of doing so.</div></div>
+  <div class="cl"><div class="n">8.3</div><div class="t">To the extent permitted by law, Indium is not liable for penalties, loss or action arising from your decisions as the reporting entity, from information you provide that is inaccurate, or from your staff not completing the workflow. Neither party is liable for indirect or consequential loss.</div></div>
+  <div class="cl"><div class="n">8.4</div><div class="t">Indium's total liability under this agreement in any 12-month period is capped at the fees paid by you in that period.</div></div>
+  <h2 class="sec"><span class="sec-num">9.</span> Termination</h2>
+  <div class="cl"><div class="n">9.1</div><div class="t">Either party may end this agreement on 30 days' written notice after the Initial Term, or immediately if the other party commits a material breach not remedied within 14 days of notice, or becomes insolvent.</div></div>
+  <div class="cl"><div class="n">9.2</div><div class="t">On termination you remain liable for fees accrued to the termination date. Clauses on data, confidentiality, IP and liability survive.</div></div>
+  <div class="foot"><span>IndiumOS Pty Ltd &nbsp;·&nbsp; <span class="c">Compliance Services Agreement</span></span><span>Page 4 of 6</span></div>
+</section>
+
+<!-- PAGE 5 -->
+<section class="page">
+  <div class="runhead"><span class="rh-name">Compliance Services Agreement</span><span class="r">Execution</span></div>
+  <h2 class="sec"><span class="sec-num">10.</span> General</h2>
+  <div class="cl"><div class="n">10.1</div><div class="t">This agreement is governed by the laws of <strong>Victoria, Australia</strong>, and the parties submit to the courts of that State.</div></div>
+  <div class="cl"><div class="n">10.2</div><div class="t">The parties will attempt to resolve any dispute in good faith before starting proceedings, other than for urgent relief.</div></div>
+  <div class="cl"><div class="n">10.3</div><div class="t">This document is the entire agreement between the parties on its subject matter and replaces any earlier proposal or discussion. Variations must be in writing and signed by both parties.</div></div>
+  <div class="cl"><div class="n">10.4</div><div class="t">Neither party may assign this agreement without the other's consent, which will not be unreasonably withheld.</div></div>
+  <div class="cl"><div class="n">10.5</div><div class="t">Notices may be given by email to the contacts listed below and are taken to be received on the next business day.</div></div>
+  <div class="callout" style="margin-top:16px;"><div class="ct">Before signing</div><p>Confirm the ABN and ACN shown for each party, and the Effective Date. The provider identifiers are held under Antimony Studio pending IndiumOS Pty Ltd registration. This agreement is commercial terms in plain form and should be read alongside any legal review you choose to obtain.</p></div>
+  <h2 class="sec" style="margin-top:24px;"><span class="sec-num">11.</span> Execution</h2>
+  <p class="sec-lead">Signed as an agreement by the parties on the dates written below.</p>
+  <div class="sigblock">
+    <div class="sig"><div class="cap">For IndiumOS Pty Ltd</div><div class="line"></div><div class="lbl">Signature</div><div class="row2"><div class="line"></div><div class="lbl">Name &nbsp;·&nbsp; Sam Hill, Director</div></div><div class="row2"><div class="line"></div><div class="lbl">Date</div></div></div>
+    <div class="sig"><div class="cap">For H &amp; B Real Estate</div><div class="line"></div><div class="lbl">Signature</div><div class="row2"><div class="line"></div><div class="lbl">Name &nbsp;·&nbsp; Tim Harris</div></div><div class="row2"><div class="line"></div><div class="lbl">Date</div></div></div>
+  </div>
+  <div class="foot"><span>IndiumOS Pty Ltd &nbsp;·&nbsp; <span class="c">Compliance Services Agreement</span></span><span>Page 5 of 6</span></div>
+</section>
+
+<!-- PAGE 6 CONTACT -->
+<section class="page contact">
+  <svg class="lattice" viewBox="0 0 210 297" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <pattern id="hex2" width="26" height="30" patternUnits="userSpaceOnUse">
+        <path d="M13 0 L26 7.5 L26 22.5 L13 30 L0 22.5 L0 7.5 Z" fill="none" stroke="#5E2BDA" stroke-width="0.4" opacity="0.5"/>
+      </pattern>
+      <radialGradient id="glow2" cx="22%" cy="82%" r="60%">
+        <stop offset="0%" stop-color="#5E2BDA" stop-opacity="0.5"/><stop offset="100%" stop-color="#271337" stop-opacity="0"/>
+      </radialGradient>
+    </defs>
+    <rect width="210" height="297" fill="#271337"/><rect width="210" height="297" fill="url(#glow2)"/>
+    <rect x="0" y="30" width="120" height="180" fill="url(#hex2)"/>
+  </svg>
+  <div class="cover-inner">
+    <div class="wordmark" style="margin-bottom:40px;"><b>indium</b><i>.</i></div>
+    <div class="cover-eyebrow">Contact</div>
+    <div class="cover-title" style="font-size:38px;margin-top:12px;">Questions before<br>you sign?</div>
+    <div class="lime-rule"></div>
+    <div class="cover-meta" style="margin-top:36px;border-top:1px solid rgba(186,190,251,.28);">
+      <div class="cell"><div class="ck">Contact</div><div class="cv">Sam Hill</div></div>
+      <div class="cell"><div class="ck">Email</div><div class="cv">sam@indium.com</div></div>
+      <div class="cell"><div class="ck">Entity</div><div class="cv">IndiumOS Pty Ltd</div></div>
+      <div class="cell"><div class="ck">Location</div><div class="cv">Melbourne, Victoria</div></div>
+    </div>
+    <div class="cover-sub" style="margin-top:40px;font-size:10pt;color:#A79FCB;max-width:120mm;">Real estate intelligence and compliance, built for the AUSTRAC era. Indium is a product of Antimony Studio.</div>
+  </div>
+</section>
+
+</div>
+
+<script>
+  // mirror provider ACN and effective date from cover into the body clauses
+  function mirror(srcId, dstId){
+    var s=document.getElementById(srcId), d=document.getElementById(dstId);
+    if(!s||!d) return;
+    var sync=function(){ d.textContent = s.textContent.trim() || d.dataset.ph || ''; };
+    s.addEventListener('input', sync);
+  }
+  mirror('ind-acn','ind-acn-body');
+  mirror('eff-date','eff-date-body');
+  // keep body copies editable too, mirroring back
+  ['ind-acn-body','eff-date-body'].forEach(function(id){
+    var el=document.getElementById(id); if(!el) return;
+    el.setAttribute('contenteditable','true');
+  });
+  // make all .edit spans contenteditable
+  document.querySelectorAll('.edit').forEach(function(el){ el.setAttribute('contenteditable','true'); });
+</script>
+</body>
+</html>
